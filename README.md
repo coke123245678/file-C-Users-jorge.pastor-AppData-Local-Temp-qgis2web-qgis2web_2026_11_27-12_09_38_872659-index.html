@@ -1,0 +1,1 @@
+# file-C-Users-jorge.pastor-AppData-Local-Temp-qgis2web-qgis2web_2026_11_27-12_09_38_872659-index.html
